@@ -11,7 +11,7 @@ const outfit = Outfit({
 
 export const metadata: Metadata = {
   title: "Will You Be My Valentine?",
-  description: "A special message for Faith",
+  description: "A special message for My Baby",
 };
 
 export default function RootLayout({
